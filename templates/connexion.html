@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>connexion</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='css/main.css')}}">
+</head>
+<body class="prem-page">
+   
+  <div class="containerco">
+    <div class="logoco"></div>
+    <h1>Nom de la plateforme</h1>
+    <p class="subtitle">Welcome</p>
+
+    <div class="s1"><form action="/connexion"  name="enregistrement_med"method="POST" >
+        <label for="Email">Email</label>
+        <input class="pp1" type="email" id="email" name="email" placeholder="@example.com" required>
+        <label for="Mot de passe">Password</label>
+        <input class="pp1" type="password"name="mot_de_passe" placeholder="mot de passe" required>
+    </div>
+    <div class="checkbox-container">
+      <input type="checkbox" id="show-password">
+      <label for="show-password" class="checkbox-label">Mot de passe visible</label>
+    </div>
+    <div class="forgot-password">
+      <a href="#" id="forgot-password-link">Mot de passe oublié ?</a>
+    </div>
+    
+    <a href="/accueil"><button type="submit" class="btn-primary">CONNEXION</button></a>
+    <a href="/inscription" class="signin-link">Créer Compte</a>
+  </div>
+  </form>
+
+
+  {% if var %}
+    {{var["email"]}}
+    {% endif %}
+
+    {% if var %}
+    {{var["mot_de_passe"]}}
+    {% endif %}
+</body>
+</html>

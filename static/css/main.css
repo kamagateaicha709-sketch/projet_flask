@@ -1,0 +1,250 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+
+/*page d'inscrisption*/
+
+.cont {
+width: 500px;
+text-align: center;
+
+}
+        
+.headerins {
+text-align: center;
+margin-bottom: 40px;
+}
+        
+.platform-name {
+font-size: 28px;
+font-weight: bold;
+margin-bottom: 5px;
+letter-spacing: 1px;
+}
+        
+.platform-subtitle {
+font-size: 14px;
+opacity: 0.8;
+}
+.login-box {
+background: rgba(255, 255, 255, 0.1);
+backdrop-filter: blur(10px);
+border-radius: 15px;
+padding: 30px;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+        
+.login-title {
+text-align: center;
+font-size: 24px;
+margin-bottom: 25px;
+font-weight: 600;
+}
+        
+.form-group {
+margin-bottom: 20px;
+}
+.input-field::placeholder {
+color: rgba(255, 255, 255, 0.6);
+}
+        
+input.field{
+flex-direction:column; 
+display: flex;margin: 10px ;
+text-align: center;
+width: 420px;
+height: 40px;
+
+}
+.insb {background: linear-gradient(135deg, #1a2a3a 0%, #2c3e50 100%);
+color: white;
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 20px;
+}
+
+.login-btn {
+width: 100%;
+padding: 15px;
+background: #3498db;
+color: white;
+border: none;
+border-radius: 8px;
+font-size: 16px;
+font-weight: 600;
+cursor: pointer;
+transition: background 0.3s ease;
+}
+        
+.login-btn:hover {
+background: #2980b9;
+}
+input.field1{
+margin: 4px ;
+text-align: center;
+width: 200px;
+height: 40px;
+}
+
+        
+/* Style global */
+body.prem-page{
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: rgb(48, 46, 46);
+}
+/*page connexion*/
+
+/* Conteneur principal */
+.containerco {
+   box-shadow: 25%;border-radius:30px;
+
+@keyframes glow {
+  0% {
+    box-shadow: 0 0 5px white;
+  }
+  50% {
+    box-shadow: 0 0 20px white;
+  }
+  100% {
+    box-shadow: 0 0 5px white;
+  }
+}
+border: 2px solid white;
+animation: glow 2s infinite;
+
+text-align: center;background-color:white
+}
+/* Partir formulaire1 */
+input.pp1{ 
+    flex-direction:column; display: flex;margin: 10px ;text-align: center;width: 360px;
+height: 30px;
+}
+.s1{
+    text-align: center;color:rgb(15, 14, 14);margin-bottom:100px;position: relative;
+    ; margin-top: 50px;margin: 20px;
+
+}
+label{color: #666;
+}
+/* Logo fictif en cercle bleu */
+.logoco {
+  width: 60px;
+  height: 60px;
+  background: #1da1f2;
+  border-radius: 50%;
+  margin: 0 auto 20px auto;
+}
+
+/* Titre */
+h1 {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 0;
+  color: #111;
+}
+
+/* Sous-titre */
+.subtitle {
+  font-size: 18px;
+  color: #666;
+  margin: 10px 0 30px 0;
+}
+
+/* Bouton principal */
+.btn-primary {
+  display: block;
+  width: 250px;
+  padding: 15px;
+  margin: 0 auto 20px auto;
+  font-size: 16px;
+  font-weight: bold;
+  background: #1da1f2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0,3s ease;
+}
+
+.btn-primary:hover {
+  background: #0d8ddb;
+}
+
+/* Lien de connexion */
+.signin-link {
+  display: block;
+  font-size: 16px;
+  color: #1da1f2;
+  text-decoration: none;
+}
+
+.signin-link:hover {
+  text-decoration: underline;
+}
+/*Titre2*/
+.texteanime{
+    color: #1E90FF;margin: 20px;margin-left:590px;
+    margin-bottom: 45px;text-align:center;height: 30px;width:156px;
+}
+ @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .texteanime {
+      animation: fadeIn 2s ease-in-out forwards;
+    
+}
+/* coter mot de pass*/
+
+.checkbox-container {        
+  display: flex;
+  align-items: center;
+  margin-left: 25px;
+  
+}
+        
+.checkbox-container input {
+  margin-right: 5px;
+  width: 18px;
+  height: 18px;
+        
+ }
+
+.checkbox-label {
+  font-size: 14px;
+   
+            
+}
+
+/* Gestion de l'affichage du mot de passe*/
+
+.forgot-password {
+  margin-left: 225px;
+  margin-bottom: 25px;
+        }
+
+        
+.forgot-password a {
+  color: #3498db;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+        }
+        
+.forgot-password a:hover {
+  color: #5dade2;
+  text-decoration: underline;
+        }

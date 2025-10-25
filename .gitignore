@@ -1,0 +1,15 @@
+# Votre environnement virtuel
+.mod/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Sessions Flask
+flask_session/
+
+# Votre base de données
+db
+
+# Secrets
+.env

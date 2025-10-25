@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inscription</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='css/main.css')}}">
+</head>
+<body  class="insb">
+    <div class="cont">
+
+        <div class="headerins">
+            <div class="platform-name">Plataforme</div>
+            <div class="platform-subtitle">Service Médical en Ligne</div>
+        </div>
+
+        <div class="login-box">
+        <h2 class="login-title">INSCRIPTION</h2>
+        <div class="k2">
+        <form id="loginForm" name="enregistrement_med"method="POST" action="/inscription">
+        <div class="form-group"> 
+        <label for="nom"></label>
+        <input type="text" class="field1" name="nom" placeholder="Votre Nom" required>
+        <label for="prenom"></label>
+        <input  type="text"class="field1" name="prenoms" placeholder="Votre Prenoms" required>
+        </div>
+        </div>
+        <div class="k1">
+            <div class="form-group">
+            <label for="E-MAIL"></label>
+            <input class="field" type="email" id="email" name="email" placeholder="E-MAIL" required>
+            <label for="SPECILITE"></label>
+            <input type="text" class="field" name="specialite"placeholder="Votre Spécialité" required>
+            <label for="password"></label>
+            <input  type="password" class="field" name="mot_de_passe" placeholder="Nouveau mot de passe" required>
+            <label for="password"></label>
+            <input type="password"class="field" name="confirmation" placeholder="Confirmer le mot de passe" required>
+            </div>
+        </div>
+        <div> <a href="accueil"><button class="login-btn">INSCRIPTION</button></a></div>
+        </div>
+        <a href="/connexion" class="signin-link">Déjà inscrit ? Se connecter</a>
+    </div>
+    </form>
+
+    {% if var %}
+    {{var["nom"]}}
+    {% endif %}
+
+    {% if var %}
+    {{var["prenoms"]}}
+    {% endif %}
+
+    {% if var %}
+    {{var["email"]}}
+    {% endif %}
+
+    {% if var %}
+    {{var["specialite"]}}
+    {% endif %}
+
+    {% if var %}
+    {{var["mot_de_passe"]}}
+    {% endif %}
+
+    {% if var %}
+    {{var["confirmation"]}}
+    {% endif %}
+</body>
+</html>
